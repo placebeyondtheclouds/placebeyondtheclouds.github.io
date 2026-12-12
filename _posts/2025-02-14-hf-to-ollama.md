@@ -100,6 +100,7 @@ DOCKER_HOST="ssh://$USER@192.168.3.200" docker exec -it ollama bash
 
 creating Ollama model from GGUF file:
 
+{% raw %}
 ```shell
 tee WhiteRabbitNeo-2.5-Qwen-2.5-Coder-7B-Q8_0.modelfile <<EOF
 FROM "./WhiteRabbitNeo-2.5-Qwen-2.5-Coder-7B-Q8_0.gguf"
@@ -122,6 +123,7 @@ EOF
 ollama create "WhiteRabbitNeo-2.5-Qwen-2.5-Coder-7B-Q8_0" -f WhiteRabbitNeo-2.5-Qwen-2.5-Coder-7B-Q8_0.modelfile
 
 ```
+{% endraw %}
 
 test with:
 

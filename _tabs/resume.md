@@ -25,7 +25,7 @@ Data center engineer, DevOps, CEPH storage engineer, Infrastructure engineer, Si
 
 ## Summary:
 
-Network and system administration, on-prem, cybersecurity, data engineering, machine learning, DevOps, data analytics. Focused on open-source solutions. I like the concept of a data-driven world and getting insights from data, enjoy building complex systems. Love learning new things and adding value to other people's lives.
+Network and system administration, on-prem, cybersecurity, data engineering, machine learning, DevOps, data analytics, local AI. Focused on open-source solutions. I like the concept of a data-driven world and getting insights from data, enjoy building complex systems. Love learning new things and adding value to other people's lives.
 
 ## Projects:
 
@@ -51,7 +51,9 @@ My other [Projects](/projects)
 - Shuai Wang, Yuzhu Liang, Tianheng Wang, Wei Huang, Ke Xu, Aleksandr Mitkov, Shuting Yuan, Jun Ding, Lining Wang, Yongdao Zhou, Quansheng Xia, Qibin Ran, Unraveling the influence of essential climatic factors on the number of tones through an extensive database of languages in China, Journal of Language Evolution, Volume 9, Issue 1-2, January/July 2024, Pages 29–48, https://doi.org/10.1093/jole/lzae009
 - 陆旭,Aleksandr Mitkov,冉启斌.从词向量计算看汉语名词和动词的关系[J].语言教学与研究,2024,(03):57-67.《语言文字学》2024年第10期全文转载。《词汇学理论与应用（十二）》
 - Masters thesis: Using machine learning in an experimental study on the Chinese tones acquisition by Russian students. CNKI:CDMD:2.1022.487181
-
+- Wang T, Ding J, Xu K, Mitkov A, Wang L, et al. (2026) Acoustic distances of 300 core words imply Indo-European phylogeny and chronology. PLOS ONE 21(12): e0364132. 
+- 陆旭,Aleksandr Mitkov,许可,冉启斌.英汉基本词汇关系的复杂网络图谱呈现——基于词向量相似度计算的方式[J].语言学论丛(CSSCI来源期刊)，2026年第4期，2026年11月26 日出版
+- 陆旭,Aleksandr Mitkov,冉启斌.《词向量距离计算对“没的说”类习用语核心语义的验证》，《语言教学与研究》，2026年第6期（总第242期），2026年11月出版
 
 ## Skills (most recent experience):
 
