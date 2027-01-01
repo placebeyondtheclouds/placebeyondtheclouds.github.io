@@ -100,16 +100,20 @@ sudo shutdown -r now
 
 ### results
 
-the benchmark is
+the benchmark is [bench_gpu_unlock.py](/assets/scripts/bench_gpu_unlock.py){: download="" }
 
 ```bash
 #need to redo this one
-#docker run  --gpus='"device=0"' -it --rm dizcza/docker-hashcat hashcat -b
+#docker run  --gpus='"device=0"' --init --rm dizcza/docker-hashcat hashcat -b
 
 powerprofilesctl set performance
 #or
 powerprofilesctl set balanced
 
+#monitor
+nvidia-smi dmon -i 2 -s pc
+
+#benchmark
 docker run --rm --gpus '"device=2"' -v /tmp:/work -w /work \
   pytorch/pytorch:2.6.0-cuda12.4-cudnn9-runtime \
   python3 /work/bench_gpu_unlock.py --label before-after
